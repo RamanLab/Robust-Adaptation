@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Robust-Adaptation"
+type: software
+abstract: "MATLAB scripts accompanying a systems-theoretic study of which adaptive network structures stay robust when parameters drift or signals are noisy."
+authors:
+  - given-names: "Priyan"
+    family-names: "Bhattacharya"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Arun K."
+    family-names: "Tangirala"
+repository-code: "https://github.com/RamanLab/Robust-Adaptation"
+url: "https://ramanlab.github.io/software/robust-adaptation/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "On biological networks capable of robust adaptation in the presence of uncertainties: A linear systems-theoretic approach"
+  authors:
+    - given-names: "Priyan"
+      family-names: "Bhattacharya"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Arun K."
+      family-names: "Tangirala"
+  journal: "Mathematical Biosciences"
+  year: 2023
+  volume: "358"
+  start: "108984"
+  doi: "10.1016/j.mbs.2023.108984"
+
